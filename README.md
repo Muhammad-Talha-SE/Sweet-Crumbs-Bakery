@@ -11,7 +11,6 @@ Sweet Crumbs Bakery is a multi-page bakery website developed using HTML and CSS.
 ## Website Pages
 - Home
 - Products
-- About
 - Contact
 
 ## Group Members
